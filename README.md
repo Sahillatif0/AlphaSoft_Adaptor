@@ -1,7 +1,5 @@
 # AlphaSoft Payment Adapter Assignment
 
-This workspace contains a series of Java examples demonstrating the Adapter design pattern. The structure follows the given assignment instructions, with a `base` scenario and five additional exercises.
-
 ## Directory Layout
 ```
 /base
@@ -16,9 +14,6 @@ This workspace contains a series of Java examples demonstrating the Adapter desi
 /exercise5
 ```
 Each folder mirrors the base scenario with its own `core`, `external`, `integration`, and `client` packages.
-
-## How to Compile & Run
-Open a PowerShell terminal and `cd` to the workspace root (`E:\UNI\SEM6\SE`). Use the commands listed below for each scenario.
 
 ### Base Scenario
 ```powershell
@@ -88,4 +83,3 @@ javac exercise5\core\PaymentService.java `
 java exercise5.client.Main
 ```
 
-\* You may re-run `javac` with only modified files if you edit code again. Remove generated `.class` files with `Get-ChildItem -Recurse -Filter *.class | Remove-Item` when needed.
