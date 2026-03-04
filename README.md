@@ -83,3 +83,7 @@ javac exercise5\core\PaymentService.java `
 java exercise5.client.Main
 ```
 
+## Outputs
+
+![AlphaSoft Payment Adapter Output](./output1.png)
+![AlphaSoft Payment Adapter Output](./output2.png)
